@@ -1,3 +1,4 @@
+![ytdemo](https://github.com/user-attachments/assets/7aa415ab-b21c-45c8-87dc-deb6b5576f39)
 # StreamSense — AI-Powered YouTube Live Clone
 
 A YouTube live stream clone that treats live chat as a real-time event stream — with AI-powered summarization, sentiment analysis, viral moment detection, and live analytics.
