@@ -3,7 +3,7 @@
 
 A YouTube live stream clone that treats live chat as a real-time event stream — with AI-powered summarization, sentiment analysis, viral moment detection, and live analytics.
 
-![CI](https://github.com/your-username/streamsense/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/jharnois444/streamsense/actions/workflows/ci.yml/badge.svg)
 
 ---
 
